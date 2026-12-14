@@ -6,7 +6,7 @@
 Бесплатная портативная программа для скачивания видео, аудио и субтитров из интернета, а также локальной ИИ-транскрибации.
 </p>
 
-<img width="1155" height="1238" alt="scr_rus" src="https://github.com/user-attachments/assets/365d7ffa-c49a-4168-beea-746d77e69831" />
+<img width="866,25" height="928,5" alt="scr_rus" src="https://github.com/user-attachments/assets/365d7ffa-c49a-4168-beea-746d77e69831" />
 
 ## Особенности Grabio
 - Скачивание видео, аудио и субтитров с выбором формата, качества и языка аудиодорожки.
