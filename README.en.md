@@ -7,7 +7,7 @@ A free portable application for downloading videos, audio, and subtitles from th
 </p>
 
 <p align="center">
-<img width="700" height="750" alt="Grabio interface in English" src="scr_eng.png" />
+<img width="700" height="750" alt="scr_eng" src="https://github.com/user-attachments/assets/31338478-4dc3-44d1-b13f-9a2ea4729d70" />
 </p>
 
 ## Grabio Features
