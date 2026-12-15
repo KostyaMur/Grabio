@@ -12,7 +12,6 @@ A free portable application for downloading videos, audio, and subtitles from th
 
 ## Grabio Features
 - Download videos, audio, and subtitles with your choice of format, quality, and audio language.
-- Support for Yandex automatic voice-over translation into Russian.
 - Local Whisper-powered transcription (CPU or NVIDIA GPU) directly from a link.
 - Speaker identification, timestamps, translation into Russian, and filler word removal.
 - Export text to TXT, DOCX, MD, SRT, VTT, and JSON.
