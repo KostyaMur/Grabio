@@ -32,7 +32,7 @@ Free to use. No installation required.
 
 Version 0.9.0 Beta
 
-**[Download Grabio for Windows](../../releases)**
+**[Download Grabio for Windows](https://github.com/KostyaMur/Grabio/releases/download/v0.9.0-beta/Grabio_v0.9.0-beta_Standard_Windows_x64_Portable.zip)**
 
 **Getting started:** Extract the ZIP archive and run `Grabio.exe`.
 
