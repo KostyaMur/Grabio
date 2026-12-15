@@ -33,7 +33,7 @@
 
 Версия 0.9.0 Beta
 
-**[Скачать Grabio для Windows]()**
+**[Скачать Grabio для Windows](https://github.com/KostyaMur/Grabio/releases/download/v0.9.0-beta/Grabio_v0.9.0-beta_Standard_Windows_x64_Portable.zip)**
 
 **Установка:** Распакуйте ZIP-архив и запустите Grabio.exe.
 
